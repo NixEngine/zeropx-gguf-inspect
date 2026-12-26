@@ -1,0 +1,7 @@
+relative_path,folder,filename,suffix,size_bytes,mtime_epoch,mtime_local,sha256
+gguf_inspect\cli.py,gguf_inspect,cli.py,.py,1555,1786980316.380857,2026-08-17 12:25:16,0b5256ce02e2985c3d8c5dfaba45ad3ba53e574d7dc7d8b34313f2909c9e61f1
+gguf_inspect\core.py,gguf_inspect,core.py,.py,16184,1786980270.7127223,2026-08-17 12:24:30,f4d3fe6c81a1994a059fad6954961cdb958772f72b68dbca051645bca5c05829
+gguf_inspect\__init__.py,gguf_inspect,__init__.py,.py,665,1786980210.6628096,2026-08-17 12:23:30,45cb6d9b56f381520de2b1b02718ae6847b8dacedeb4e9a82d4b52bda077f9aa
+gguf_inspect\__pycache__\cli.cpython-314.pyc,gguf_inspect\__pycache__,cli.cpython-314.pyc,.pyc,2458,1786980731.9199116,2026-08-17 12:32:11,259906cf35e8878f1b2efa278cd96ca9de17bc8b3b0df78c32d191b7a9feb97b
+gguf_inspect\__pycache__\core.cpython-314.pyc,gguf_inspect\__pycache__,core.cpython-314.pyc,.pyc,25319,1786980454.0036278,2026-08-17 12:27:34,9644f6f873cf7172dc4a41853f329f78c29fb5c060fe2b78c8ea2d6c5765c817
+gguf_inspect\__pycache__\__init__.cpython-314.pyc,gguf_inspect\__pycache__,__init__.cpython-314.pyc,.pyc,756,1786980453.996631,2026-08-17 12:27:33,8fd1dfa529351588f2209584c21ec5dfe8cfae0f683096e364f16ca41c3225d2

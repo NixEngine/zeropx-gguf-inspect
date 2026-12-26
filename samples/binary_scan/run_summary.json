@@ -1,0 +1,17 @@
+{
+  "tool": "gguf-inspect",
+  "version": "0.1.0",
+  "root": "./workspace/gguf_inspect\\src",
+  "out": "./workspace/gguf_inspect\\samples\\binary_scan",
+  "started_epoch": 1786981005.8848953,
+  "ended_epoch": 1786981005.9030309,
+  "file_count": 6,
+  "gguf_count": 0,
+  "scan_strings": false,
+  "notes": [
+    "Static binary audit only",
+    "No model loading",
+    "No chat_template rendering",
+    "No external API calls"
+  ]
+}

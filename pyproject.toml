@@ -1,0 +1,51 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "zeropx-gguf-inspect"
+version = "0.3.0"
+description = "Zero-dependency static inspection of GGUF model files. Extracts chat_template, tokenizer metadata, tensor info; flags prompt-injection surface. Does not load the model."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{ name = "Dr. Vander Geraldo Rodrigues da Cunha Júnior", email = "vgrcjr@gmail.com" }]
+keywords = ["gguf", "llama.cpp", "ollama", "lm-studio", "security", "static-analysis", "prompt-injection"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Security",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: System :: Systems Administration",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+ledger = ["zeropx-receipt-chain>=0.2"]
+
+[project.scripts]
+gguf-inspect = "gguf_inspect.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/NixEngine/zeropx-gguf-inspect"
+Repository = "https://github.com/NixEngine/zeropx-gguf-inspect"
+Issues = "https://github.com/NixEngine/zeropx-gguf-inspect/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gguf_inspect"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/samples", "/README.md", "/LICENSE", "/AI_PROVENANCE_POLICY.md", "/CHANGELOG.md"]
